@@ -1,0 +1,8 @@
+class,code,training_rows,training_landslides,training_share,grid_cells,model_level
+Water,1,0,0,0.0,639,Other
+Trees,2,122,76,0.45185185185185184,28353,Trees
+Flooded vegetation,4,0,0,0.0,15,Other
+Crops,5,18,1,0.06666666666666667,9479,Other
+Built area,7,129,42,0.4777777777777778,54705,Built area
+Barren,8,0,0,0.0,2,Other
+Rangeland,11,1,0,0.003703703703703704,829,Other

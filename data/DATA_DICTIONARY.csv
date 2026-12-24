@@ -1,0 +1,33 @@
+column,table,units,definition
+point_id,points,text,Unique point name. L = landslide; r = random non-landslide; t = terrain-matched non-landslide
+label,points,0 or 1,1 = landslide; 0 = non-landslide
+strategy,points,text,"landslide, random or terrain_matched"
+replicate,points,integer,Non-landslide draw number 1 to 10; 0 for landslides. Random replicate 1 is the primary set
+spatial_fold,points,1 to 5,Spatial cross-validation fold from 2 km blocks
+block_id,points,integer,2 km block identifier (column index x 1000 + row index)
+exclude_from_training_when_testing_fold,points,text,"Semicolon-separated folds. When fold k is the test fold, drop this row from training if k is listed. Guarantees at least 500 m between train and test points. 'none' = never drop"
+lon,points,degrees,WGS84 longitude
+lat,points,degrees,WGS84 latitude
+x_utm,points,m,EPSG:32646 easting. Non-landslides are at cell centres; landslides keep their reported position
+y_utm,points,m,EPSG:32646 northing
+row,all,cell,Row index in the 309 x 622 grid (0 at top)
+col,all,cell,Column index in the 309 x 622 grid (0 at left)
+min_dist_to_landslide_m,points,m,Distance to the nearest of the 162 original landslide rows. 0 for landslides
+max_slope_5x5_deg,points,degrees,Largest slope in the 5 x 5 cell window around the point. Below 5 suggests a location problem or a cut too small for 30 m data
+elevation_m,factor,m,Band 1. Elevation model reprojected bilinearly to the 30 m grid
+slope_deg,factor,degrees,Band 2. Horn method on the UTM DEM
+aspect_deg,factor,degrees,Band 3. Clockwise from north. -1 = flat. Treat as circular or use aspect_sin and aspect_cos
+curvature,factor,1/100 m,Band 4. Total curvature using the ArcGIS formula. Positive = convex.
+spi_ln,factor,ln index,Band 5. Natural log of GRASS r.watershed multiple-flow-direction stream power index
+twi_ln,factor,ln index,Band 6. GRASS r.watershed multiple-flow-direction topographic convergence index
+tri,factor,m,Band 7. Riley terrain ruggedness index
+lulc_code,factor,class code,"Band 8. Majority of 10 m lulc.tif. 1 Water, 2 Trees, 4 Flooded vegetation, 5 Crops, 7 Built area, 8 Barren, 11 Rangeland (legend inferred from the ArcGIS project)"
+ndvi,factor,index,Band 9. ndvi.tif reprojected bilinearly. Image date unknown
+precip_mm,factor,mm/yr (inferred),Band 10. Bilinear surface through native CHIRPS 0.05 degree cell centres. Period unknown
+drainage_density_km_km2,factor,km/km2,"Band 11. Channel length within 500 m radius, from the 300-cell (0.27 km2) network"
+dist_river_m,factor,m,Band 12. Euclidean distance to the 300-cell (0.27 km2) network
+dist_road_m,factor,m,Band 13. Euclidean distance to all 3971 OSM lines
+soil_code,factor,class code,"Band 14. Nearest neighbour. 4 Sandy loam, 6 Loam, 7 Clay loam (legend inferred from the ArcGIS project). Effective resolution about 250 m"
+aspect_sin,derived,-1 to 1,Sine of aspect (eastness). 0 for flat cells
+aspect_cos,derived,-1 to 1,Cosine of aspect (northness). 0 for flat cells
+alt_dist_road_published_m,alternative,m,Distance to the 120-line Road.shp. For sensitivity only

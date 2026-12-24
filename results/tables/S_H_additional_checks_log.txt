@@ -1,0 +1,16 @@
+            roc_auc   brier     ece     mcc
+LR-L2        0.7263  0.2210  0.1324  0.2743
+RF           0.8455  0.1640  0.0609  0.4932
+RF-cal-sig   0.8420  0.1617  0.0627  0.5121
+dropped per inner split [ 2.  9. 24.] 75
+share of tree outputs exactly 0/1 [1. 1. 1. 1. 1.]
+max |tot-(EV+AL)| 2.6922908347160046e-15 median epi share 0.9999999999999998
+epi_sd rho_tot 1.000 raw 0.774 partial 0.055 p=0.37
+share rho_tot -0.061 raw -0.088 partial -0.064 p=0.293
+MI rho_tot 1.000 raw 0.773 partial -0.081 p=0.184
+tercile 0 brier 0.037 err 0.033
+tercile 1 brier 0.213 err 0.311
+tercile 2 brier 0.245 err 0.411
+AUC check 0.8455951917190717 vs oof 0.8455951917190717
+strat thr by fold [0.388, 0.193, 0.256, 0.298, 0.297] FNR 0.118 FPR 0.338
+grouped thr by fold [0.451, 0.316, 0.401, 0.406, 0.362] FNR 0.202 FPR 0.252

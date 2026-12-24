@@ -1,0 +1,11 @@
+model_set,fold,test_landslides,test_nonlandslides,train_landslides,train_nonlandslides,dropped_by_500m_rule,test_blocks,train_blocks,min_train_test_distance_m
+slides_flows,1,25,33,30,101,29,5,24,602.9925372672534
+slides_flows,2,4,25,55,109,25,6,25,670.9076164073884
+slides_flows,3,12,37,44,82,43,8,21,659.1439186825911
+slides_flows,4,15,25,38,105,35,6,25,646.3955420154531
+slides_flows,5,11,31,52,108,16,6,24,763.3149255769765
+falls_topples,1,5,33,33,101,24,5,24,602.9925372672534
+falls_topples,2,7,25,29,109,26,6,24,849.5881355103778
+falls_topples,3,9,37,25,82,43,8,20,740.9453421137082
+falls_topples,4,11,25,29,105,26,6,25,651.1994421765589
+falls_topples,5,13,31,23,108,21,6,24,763.0461925633541

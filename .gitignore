@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+# row-level data: released on acceptance (see data/README.md)
+data/*
+!data/README.md
+!data/DATA_DICTIONARY.csv
+!data/dataset/
+data/dataset/*
+!data/dataset/tables/
+data/dataset/tables/*
+!data/dataset/tables/_sampling_params.json
+results/tables/grid_predictions_94022cells.csv
+results/tables/T_shap_GPC_prob_factor_level_per_point.csv
+# caches and regenerated figures
+results/cache/
+results/figures/
+code/figures/basemap/
+code/figures/data/
+code/dataset/ds_work/

@@ -1,0 +1,31 @@
+model,fold,alpha,alpha_at_bound,youden_thr,kernel,log_marginal_likelihood,C,max_features,min_samples_leaf,calibration
+BLR,1,9.728937679387743,False,,,,,,,
+BLR,2,7.6097440745495915,False,,,,,,,
+BLR,3,4.512562475197603,False,,,,,,,
+BLR,4,5.937691850710989,False,,,,,,,
+BLR,5,3.9637519492944655,False,,,,,,,
+GPC,1,,,,"2.98**2 * Matern(length_scale=3.97, nu=2.5)",-110.77455462321572,,,,
+GPC,2,,,,"3.75**2 * Matern(length_scale=4.98, nu=2.5)",-111.19354292652226,,,,
+GPC,3,,,,"3.57**2 * Matern(length_scale=4.52, nu=2.5)",-103.53648181371419,,,,
+GPC,4,,,,"3.16**2 * Matern(length_scale=5.53, nu=2.5)",-106.7738255902064,,,,
+GPC,5,,,,"4.89**2 * Matern(length_scale=4.37, nu=2.5)",-95.20534484341914,,,,
+LR-L2,1,,,,,,0.03162277660168379,,,
+LR-L2,2,,,,,,0.03162277660168379,,,
+LR-L2,3,,,,,,0.1,,,
+LR-L2,4,,,,,,0.03162277660168379,,,
+LR-L2,5,,,,,,0.03162277660168379,,,
+RF,1,,,,,,,sqrt,1.0,
+RF,2,,,,,,,sqrt,1.0,
+RF,3,,,,,,,0.5,1.0,
+RF,4,,,,,,,0.5,3.0,
+RF,5,,,,,,,0.5,1.0,
+RF-cal-sig,1,,,,,,,sqrt,1.0,sigmoid
+RF-cal-sig,2,,,,,,,sqrt,1.0,sigmoid
+RF-cal-sig,3,,,,,,,0.5,1.0,sigmoid
+RF-cal-sig,4,,,,,,,0.5,3.0,sigmoid
+RF-cal-sig,5,,,,,,,0.5,1.0,sigmoid
+RF-cal-iso,1,,,,,,,sqrt,1.0,isotonic
+RF-cal-iso,2,,,,,,,sqrt,1.0,isotonic
+RF-cal-iso,3,,,,,,,0.5,1.0,isotonic
+RF-cal-iso,4,,,,,,,0.5,3.0,isotonic
+RF-cal-iso,5,,,,,,,0.5,1.0,isotonic

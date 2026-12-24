@@ -1,0 +1,4 @@
+set_a,set_b,spearman_rank_auc,kendall_tau,top5_a,top5_b
+falls_topples,pooled_119 (core 07),0.9230769230769231,0.7948717948717947,Distance to river;Aspect;Slope;TWI;NDVI,Distance to river;Aspect;TWI;Slope;Elevation
+falls_topples,slides_flows,0.9175824175824175,0.769230769230769,Distance to river;Aspect;Slope;TWI;NDVI,Distance to river;Aspect;NDVI;Distance to road;Slope
+pooled_119 (core 07),slides_flows,0.901098901098901,0.769230769230769,Distance to river;Aspect;TWI;Slope;Elevation,Distance to river;Aspect;NDVI;Distance to road;Slope

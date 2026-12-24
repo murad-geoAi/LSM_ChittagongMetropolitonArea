@@ -1,0 +1,51 @@
+{
+ "inventory": {
+  "n": 119,
+  "fail_type": {
+   "Slide": 54,
+   "Fall": 31,
+   "Topple": 14,
+   "Flow": 13,
+   "Unrecognized": 6,
+   "Complex": 1
+  },
+  "area_m2": {
+   "n": 119,
+   "median": 204.0,
+   "min": 11.0,
+   "max": 4097.0,
+   "share_lt_900": 0.9411764705882353
+  },
+  "year": {
+   "n_with_year": 112,
+   "min": 1990,
+   "max": 2017,
+   "counts": {
+    "1990": 3,
+    "2000": 2,
+    "2001": 2,
+    "2004": 7,
+    "2005": 8,
+    "2007": 49,
+    "2008": 2,
+    "2010": 1,
+    "2011": 3,
+    "2012": 4,
+    "2013": 9,
+    "2014": 7,
+    "2015": 3,
+    "2017": 12
+   }
+  },
+  "trigger": {
+   "nan": 59,
+   "Rainfall": 54,
+   "Rainfall and Hill Cutting": 6
+  },
+  "excluded": {
+   "documented": 119,
+   "excluded_coolr_accuracy_ge_1km": 16,
+   "excluded_no_attributes_rounded_coords": 16
+  }
+ }
+}

@@ -1,0 +1,6 @@
+fold,test_landslides,test_nonlandslides,train_landslides,train_nonlandslides,dropped_by_500m_rule,test_blocks,train_blocks,min_train_test_distance_m
+1,30,33,68,101,38,5,24,602.9925372672534
+2,12,25,89,109,35,6,25,670.9076164073884
+3,24,37,70,82,57,8,21,659.1439186825911
+4,27,25,73,105,40,6,25,646.3955420154531
+5,26,31,77,108,28,6,24,763.0461925633541

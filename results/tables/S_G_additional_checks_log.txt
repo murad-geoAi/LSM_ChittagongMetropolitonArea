@@ -1,0 +1,67 @@
+innerbuf maxdiff LR-L2 0.0
+innerbuf maxdiff RF 0.0
+innerbuf maxdiff RF-cal-sig 0.0
+no_ndvi GPC roc_auc 0.807 d=-0.005 (-0.017,+0.006) | brier 0.183 d=+0.002 (-0.003,+0.007)
+no_ndvi RF roc_auc 0.846 d=+0.000 (-0.009,+0.009) | brier 0.165 d=+0.000 (-0.004,+0.004)
+no_ndvi RF-cal-sig roc_auc 0.848 d=-0.001 (-0.009,+0.006) | brier 0.160 d=-0.000 (-0.003,+0.003)
+no_ndvi BLR roc_auc 0.713 d=-0.002 (-0.012,+0.007) | brier 0.234 d=+0.002 (-0.003,+0.006)
+no_ndvi LR-L2 roc_auc 0.732 d=-0.004 (-0.016,+0.007) | brier 0.219 d=+0.000 (-0.004,+0.005)
+no_lulc GPC roc_auc 0.811 d=-0.001 (-0.011,+0.009) | brier 0.180 d=-0.001 (-0.005,+0.004)
+no_lulc RF roc_auc 0.863 d=+0.018 (+0.002,+0.035) | brier 0.155 d=-0.009 (-0.016,-0.003)
+no_lulc RF-cal-sig roc_auc 0.863 d=+0.014 (-0.001,+0.030) | brier 0.152 d=-0.008 (-0.016,-0.000)
+no_lulc BLR roc_auc 0.722 d=+0.006 (-0.004,+0.018) | brier 0.229 d=-0.003 (-0.009,+0.002)
+no_lulc LR-L2 roc_auc 0.739 d=+0.003 (-0.006,+0.011) | brier 0.216 d=-0.002 (-0.006,+0.001)
+no_ndvi_no_lulc GPC roc_auc 0.798 d=-0.014 (-0.032,+0.003) | brier 0.186 d=+0.005 (-0.003,+0.013)
+no_ndvi_no_lulc RF roc_auc 0.855 d=+0.009 (-0.010,+0.028) | brier 0.158 d=-0.007 (-0.015,+0.002)
+no_ndvi_no_lulc RF-cal-sig roc_auc 0.857 d=+0.008 (-0.011,+0.026) | brier 0.156 d=-0.004 (-0.013,+0.005)
+no_ndvi_no_lulc BLR roc_auc 0.709 d=-0.006 (-0.028,+0.017) | brier 0.233 d=+0.000 (-0.011,+0.011)
+no_ndvi_no_lulc LR-L2 roc_auc 0.725 d=-0.011 (-0.032,+0.010) | brier 0.217 d=-0.001 (-0.010,+0.007)
+dict_keys(['p_mean', 'epi_var', 'alea', 'H_exp', 'total', 'H_total', 'MI', 'epi_sd', 'latent_mean', 'latent_sd'])
+GPC pGH episd raw 0.627 p=7.09e-31 partial 0.144 p=0.0178
+GPC pGH share raw 0.233 p=0.000109 partial 0.116 p=0.0577
+GPC pGH MI raw 0.545 p=2.78e-22 partial 0.152 p=0.0126
+GPC pGH latsd raw -0.023 p=0.702 partial 0.075 p=0.222
+GPC pGH relMI raw -0.027 p=0.653 partial 0.076 p=0.211
+GPC pmodel episd raw 0.627 p=7.27e-31 partial 0.144 p=0.018
+GPC pmodel share raw 0.233 p=0.00011 partial 0.115 p=0.0581
+GPC pmodel MI raw 0.545 p=2.83e-22 partial 0.151 p=0.0127
+GPC pmodel latsd raw -0.024 p=0.7 partial 0.074 p=0.223
+GPC pmodel relMI raw -0.028 p=0.651 partial 0.076 p=0.212
+GPC median share OOF 0.4987940847304533
+BLR pGH episd raw 0.428 p=1.89e-13 partial 0.016 p=0.8
+BLR pGH share raw 0.274 p=5.02e-06 partial -0.005 p=0.937
+BLR pGH MI raw 0.348 p=4.39e-09 partial 0.014 p=0.814
+BLR pGH latsd raw -0.207 p=0.00062 partial -0.035 p=0.568
+BLR pGH relMI raw -0.090 p=0.138 partial -0.025 p=0.684
+BLR pmodel episd raw 0.428 p=1.89e-13 partial 0.016 p=0.8
+BLR pmodel share raw 0.274 p=5.02e-06 partial -0.005 p=0.937
+BLR pmodel MI raw 0.348 p=4.39e-09 partial 0.014 p=0.814
+BLR pmodel latsd raw -0.207 p=0.00062 partial -0.035 p=0.568
+BLR pmodel relMI raw -0.090 p=0.138 partial -0.025 p=0.684
+BLR median share OOF 0.08335016471516477
+GPC grid share median 0.39414210948291806 q05,q95 [0.25834234 0.59967665]
+GPC episd rho w total 0.923 w latsd -0.043 w p 0.792
+GPC share rho w total 0.285 w latsd 0.734 w p 0.17
+GPC MI rho w total 0.811 w latsd 0.165 w p 0.684
+BLR grid share median 0.04500902363256487 q05,q95 [0.0183198  0.09139133]
+BLR episd rho w total 0.91 w latsd -0.164 w p 0.74
+BLR share rho w total 0.559 w latsd 0.317 w p 0.418
+BLR MI rho w total 0.719 w latsd 0.132 w p 0.572
+                        var  exp_range_m  exp_nugget_share  sph_range_m  sph_nug
+0               elevation_m      4170.72              0.07      4193.80     0.26
+1                 slope_deg      6404.73              0.57      5446.64     0.65
+2                 curvature       101.85              1.00       145.14     1.00
+3                    spi_ln      5172.61              0.47      3738.25     0.52
+4                    twi_ln      2595.12              0.28      3085.99     0.49
+5                      ndvi     20000.00              0.21     20000.00     0.21
+6                 precip_mm     20000.00              0.00     15058.04     0.00
+7   drainage_density_km_km2      1187.34              0.00      1097.77     0.00
+8              dist_river_m       832.66              0.00      1031.83     0.25
+9           dist_road_log1p     11520.88              0.48      8665.81     0.57
+10               aspect_sin       652.25              0.28       872.39     0.57
+11               aspect_cos       779.58              0.99      1083.93     0.98
+12         OOF residual GPC      1345.69              0.00      1306.08     0.05
+13                    label      1474.86              0.00      1254.88     0.00
+median exp range predictors 3382.9173188540817 median sph 3412.1219911830003 n<2000 sph 5 of 12
+pairs per bin [ 526  801 1159 1545 1392 1356 1499 1349 1326 1439 1379 1383 1547 1480
+ 1504 1483 1387 1174 1232 1007]
