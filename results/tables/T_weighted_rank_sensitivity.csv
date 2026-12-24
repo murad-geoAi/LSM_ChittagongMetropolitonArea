@@ -1,0 +1,5 @@
+weights,BLR,GPC,LR-L2,RF,RF-cal-sig,RF-cal-iso,best_overall,best_bayesian
+"old_like (MCC-heavy: rand MCC .20, spat MCC .65, Brier .10, ECE .05)",5.1499999999999995,3.95,5.8500000000000005,1.9000000000000001,2.6500000000000004,1.5,RF-cal-iso,GPC
+equal,5.6000000000000005,3.8000000000000003,5.4,2.0,2.2,2.0000000000000004,RF,GPC
+"probabilistic (Brier .5, ECE .25, AUC .25)",6.0,3.75,5.0,2.5,1.75,2.0,RF-cal-sig,GPC
+"discrimination (AUC .5, MCC .5)",5.5,4.0,5.5,2.0,2.0,2.0,RF,GPC

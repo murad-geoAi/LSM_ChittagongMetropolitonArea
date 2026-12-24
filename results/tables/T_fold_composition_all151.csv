@@ -1,0 +1,6 @@
+fold,test_landslides,test_nonlandslides,train_landslides,train_nonlandslides,dropped_by_500m_rule,test_blocks,train_blocks
+1,31,33,99,101,38,5,24
+2,33,25,95,109,40,6,25
+3,27,37,96,82,60,8,22
+4,27,25,103,105,42,6,25
+5,33,31,87,108,43,6,24

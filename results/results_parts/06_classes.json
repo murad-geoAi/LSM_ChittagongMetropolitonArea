@@ -1,0 +1,1504 @@
+{
+ "scai": {
+  "GPC": {
+   "fixed_cv": {
+    "breaks": [
+     0.2,
+     0.4,
+     0.6,
+     0.8
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0076392952115047486,
+      "upper": 0.2,
+      "cells": 50515,
+      "area_km2": 45.463499999999996,
+      "area_pct": 53.726787347642045,
+      "landslides": 7,
+      "landslide_pct": 5.88235294117647,
+      "scai": 9.133553849099147,
+      "density_ratio": 0.1094864076482815
+     },
+     {
+      "cls": "Low",
+      "lower": 0.2,
+      "upper": 0.4,
+      "cells": 18909,
+      "area_km2": 17.0181,
+      "area_pct": 20.111250558379954,
+      "landslides": 34,
+      "landslide_pct": 28.57142857142857,
+      "scai": 0.7038937695432984,
+      "density_ratio": 1.420668918051117
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.4,
+      "upper": 0.6,
+      "cells": 12285,
+      "area_km2": 11.0565,
+      "area_pct": 13.066090914892259,
+      "landslides": 27,
+      "landslide_pct": 22.689075630252102,
+      "scai": 0.5758758588415477,
+      "density_ratio": 1.73648536337612
+     },
+     {
+      "cls": "High",
+      "lower": 0.6,
+      "upper": 0.8,
+      "cells": 9391,
+      "area_km2": 8.4519,
+      "area_pct": 9.988087894322605,
+      "landslides": 40,
+      "landslide_pct": 33.61344537815126,
+      "scai": 0.2971456148560975,
+      "density_ratio": 3.3653533823283333
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.8,
+      "upper": 0.9706620501362766,
+      "cells": 2922,
+      "area_km2": 2.6298,
+      "area_pct": 3.1077832847631406,
+      "landslides": 11,
+      "landslide_pct": 9.243697478991598,
+      "scai": 0.33620564626073973,
+      "density_ratio": 2.9743700354885285
+     }
+    ]
+   },
+   "fixed_resub": {
+    "breaks": [
+     0.2,
+     0.4,
+     0.6,
+     0.8
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0076392952115047486,
+      "upper": 0.2,
+      "cells": 50515,
+      "area_km2": 45.463499999999996,
+      "area_pct": 53.726787347642045,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Low",
+      "lower": 0.2,
+      "upper": 0.4,
+      "cells": 18909,
+      "area_km2": 17.0181,
+      "area_pct": 20.111250558379954,
+      "landslides": 1,
+      "landslide_pct": 0.8403361344537815,
+      "scai": 23.932388164472144,
+      "density_ratio": 0.04178437994267991
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.4,
+      "upper": 0.6,
+      "cells": 12285,
+      "area_km2": 11.0565,
+      "area_pct": 13.066090914892259,
+      "landslides": 6,
+      "landslide_pct": 5.042016806722689,
+      "scai": 2.5914413647869647,
+      "density_ratio": 0.38588563630580436
+     },
+     {
+      "cls": "High",
+      "lower": 0.6,
+      "upper": 0.8,
+      "cells": 9391,
+      "area_km2": 8.4519,
+      "area_pct": 9.988087894322605,
+      "landslides": 46,
+      "landslide_pct": 38.655462184873954,
+      "scai": 0.2583874911792152,
+      "density_ratio": 3.8701563896775837
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.8,
+      "upper": 0.9706620501362766,
+      "cells": 2922,
+      "area_km2": 2.6298,
+      "area_pct": 3.1077832847631406,
+      "landslides": 66,
+      "landslide_pct": 55.46218487394958,
+      "scai": 0.056034274376789955,
+      "density_ratio": 17.84622021293117
+     }
+    ]
+   },
+   "jenks_cv": {
+    "breaks": [
+     0.1357213216164994,
+     0.28113775761014,
+     0.4641120810458466,
+     0.6663468595800487
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0076392952115047486,
+      "upper": 0.1357213216164994,
+      "cells": 37711,
+      "area_km2": 33.9399,
+      "area_pct": 40.10869796430623,
+      "landslides": 2,
+      "landslide_pct": 1.680672268907563,
+      "scai": 23.864675288762207,
+      "density_ratio": 0.041902937622239365
+     },
+     {
+      "cls": "Low",
+      "lower": 0.1357213216164994,
+      "upper": 0.28113775761014,
+      "cells": 22304,
+      "area_km2": 20.0736,
+      "area_pct": 23.722107591840206,
+      "landslides": 15,
+      "landslide_pct": 12.605042016806722,
+      "scai": 1.8819538689526565,
+      "density_ratio": 0.5313626526650833
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.28113775761014,
+      "upper": 0.4641120810458466,
+      "cells": 13638,
+      "area_km2": 12.2742,
+      "area_pct": 14.505115823956094,
+      "landslides": 32,
+      "landslide_pct": 26.89075630252101,
+      "scai": 0.5394089947033672,
+      "density_ratio": 1.8538808396213744
+     },
+     {
+      "cls": "High",
+      "lower": 0.4641120810458466,
+      "upper": 0.6663468595800487,
+      "cells": 11521,
+      "area_km2": 10.3689,
+      "area_pct": 12.253515134755695,
+      "landslides": 34,
+      "landslide_pct": 28.57142857142857,
+      "scai": 0.42887302971644936,
+      "density_ratio": 2.331692437412427
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.6663468595800487,
+      "upper": 0.9706620501362766,
+      "cells": 8848,
+      "area_km2": 7.9632,
+      "area_pct": 9.410563485141775,
+      "landslides": 36,
+      "landslide_pct": 30.252100840336134,
+      "scai": 0.3110714040921865,
+      "density_ratio": 3.214696004984272
+     }
+    ]
+   },
+   "jenks_resub": {
+    "breaks": [
+     0.1357213216164994,
+     0.28113775761014,
+     0.4641120810458466,
+     0.6663468595800487
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0076392952115047486,
+      "upper": 0.1357213216164994,
+      "cells": 37711,
+      "area_km2": 33.9399,
+      "area_pct": 40.10869796430623,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Low",
+      "lower": 0.1357213216164994,
+      "upper": 0.28113775761014,
+      "cells": 22304,
+      "area_km2": 20.0736,
+      "area_pct": 23.722107591840206,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.28113775761014,
+      "upper": 0.4641120810458466,
+      "cells": 13638,
+      "area_km2": 12.2742,
+      "area_pct": 14.505115823956094,
+      "landslides": 1,
+      "landslide_pct": 0.8403361344537815,
+      "scai": 17.26108783050775,
+      "density_ratio": 0.05793377623816795
+     },
+     {
+      "cls": "High",
+      "lower": 0.4641120810458466,
+      "upper": 0.6663468595800487,
+      "cells": 11521,
+      "area_km2": 10.3689,
+      "area_pct": 12.253515134755695,
+      "landslides": 13,
+      "landslide_pct": 10.92436974789916,
+      "scai": 1.1216679238737906,
+      "density_ratio": 0.8915294613635751
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.6663468595800487,
+      "upper": 0.9706620501362766,
+      "cells": 8848,
+      "area_km2": 7.9632,
+      "area_pct": 9.410563485141775,
+      "landslides": 105,
+      "landslide_pct": 88.23529411764706,
+      "scai": 0.1066530528316068,
+      "density_ratio": 9.376196681204126
+     }
+    ]
+   },
+   "quantile_cv": {
+    "breaks": [
+     0.07321198892508314,
+     0.13530441922409683,
+     0.24577063159000098,
+     0.48865430799520315
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0076392952115047486,
+      "upper": 0.07321198892508314,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 1,
+      "landslide_pct": 0.8403361344537815,
+      "scai": 23.800759396736936,
+      "density_ratio": 0.04201546611731637
+     },
+     {
+      "cls": "Low",
+      "lower": 0.07321198892508314,
+      "upper": 0.13530441922409683,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 1,
+      "landslide_pct": 0.8403361344537815,
+      "scai": 23.79949373550871,
+      "density_ratio": 0.04201770050713329
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.13530441922409683,
+      "upper": 0.24577063159000098,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 12,
+      "landslide_pct": 10.084033613445378,
+      "scai": 1.9832911446257262,
+      "density_ratio": 0.5042124060855995
+     },
+     {
+      "cls": "High",
+      "lower": 0.24577063159000098,
+      "upper": 0.48865430799520315,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 38,
+      "landslide_pct": 31.932773109243694,
+      "scai": 0.6263024667239135,
+      "density_ratio": 1.5966726192710647
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.48865430799520315,
+      "upper": 0.9706620501362766,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 67,
+      "landslide_pct": 56.30252100840336,
+      "scai": 0.3552352148766707,
+      "density_ratio": 2.8150362298601967
+     }
+    ]
+   },
+   "quantile_resub": {
+    "breaks": [
+     0.07321198892508314,
+     0.13530441922409683,
+     0.24577063159000098,
+     0.48865430799520315
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0076392952115047486,
+      "upper": 0.07321198892508314,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Low",
+      "lower": 0.07321198892508314,
+      "upper": 0.13530441922409683,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.13530441922409683,
+      "upper": 0.24577063159000098,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "High",
+      "lower": 0.24577063159000098,
+      "upper": 0.48865430799520315,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 1,
+      "landslide_pct": 0.8403361344537815,
+      "scai": 23.79949373550871,
+      "density_ratio": 0.04201770050713329
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.48865430799520315,
+      "upper": 0.9706620501362766,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 118,
+      "landslide_pct": 99.15966386554622,
+      "scai": 0.20170135081980453,
+      "density_ratio": 4.957825001843332
+     }
+    ]
+   }
+  },
+  "BLR": {
+   "fixed_cv": {
+    "breaks": [
+     0.2,
+     0.4,
+     0.6,
+     0.8
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0010736700508504268,
+      "upper": 0.2,
+      "cells": 44147,
+      "area_km2": 39.7323,
+      "area_pct": 46.953904405351935,
+      "landslides": 25,
+      "landslide_pct": 21.008403361344538,
+      "scai": 2.235005849694752,
+      "density_ratio": 0.4474261220106318
+     },
+     {
+      "cls": "Low",
+      "lower": 0.2,
+      "upper": 0.4,
+      "cells": 21253,
+      "area_km2": 19.1277,
+      "area_pct": 22.604284103720406,
+      "landslides": 21,
+      "landslide_pct": 17.647058823529413,
+      "scai": 1.2809094325441563,
+      "density_ratio": 0.7806953205222239
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.4,
+      "upper": 0.6,
+      "cells": 13365,
+      "area_km2": 12.0285,
+      "area_pct": 14.2147582480696,
+      "landslides": 26,
+      "landslide_pct": 21.84873949579832,
+      "scai": 0.650598550584724,
+      "density_ratio": 1.537046154039618
+     },
+     {
+      "cls": "High",
+      "lower": 0.6,
+      "upper": 0.8,
+      "cells": 10706,
+      "area_km2": 9.635399999999999,
+      "area_pct": 11.386696730552424,
+      "landslides": 33,
+      "landslide_pct": 27.73109243697479,
+      "scai": 0.410611185132042,
+      "density_ratio": 2.4353939595640237
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.8,
+      "upper": 0.9712422411563675,
+      "cells": 4551,
+      "area_km2": 4.0959,
+      "area_pct": 4.840356512305631,
+      "landslides": 14,
+      "landslide_pct": 11.76470588235294,
+      "scai": 0.41143030354597865,
+      "density_ratio": 2.4305453229413057
+     }
+    ]
+   },
+   "fixed_resub": {
+    "breaks": [
+     0.2,
+     0.4,
+     0.6,
+     0.8
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0010736700508504268,
+      "upper": 0.2,
+      "cells": 44147,
+      "area_km2": 39.7323,
+      "area_pct": 46.953904405351935,
+      "landslides": 1,
+      "landslide_pct": 0.8403361344537815,
+      "scai": 55.8751462423688,
+      "density_ratio": 0.01789704488042527
+     },
+     {
+      "cls": "Low",
+      "lower": 0.2,
+      "upper": 0.4,
+      "cells": 21253,
+      "area_km2": 19.1277,
+      "area_pct": 22.604284103720406,
+      "landslides": 17,
+      "landslide_pct": 14.285714285714285,
+      "scai": 1.5822998872604286,
+      "density_ratio": 0.6319914499465621
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.4,
+      "upper": 0.6,
+      "cells": 13365,
+      "area_km2": 12.0285,
+      "area_pct": 14.2147582480696,
+      "landslides": 23,
+      "landslide_pct": 19.327731092436977,
+      "scai": 0.7354592310957748,
+      "density_ratio": 1.3596946747273546
+     },
+     {
+      "cls": "High",
+      "lower": 0.6,
+      "upper": 0.8,
+      "cells": 10706,
+      "area_km2": 9.635399999999999,
+      "area_pct": 11.386696730552424,
+      "landslides": 47,
+      "landslide_pct": 39.49579831932773,
+      "scai": 0.2883014704118592,
+      "density_ratio": 3.4685913969548214
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.8,
+      "upper": 0.9712422411563675,
+      "cells": 4551,
+      "area_km2": 4.0959,
+      "area_pct": 4.840356512305631,
+      "landslides": 31,
+      "landslide_pct": 26.05042016806723,
+      "scai": 0.18580723385947417,
+      "density_ratio": 5.381921786512891
+     }
+    ]
+   },
+   "jenks_cv": {
+    "breaks": [
+     0.13689727000562282,
+     0.2911540728114,
+     0.47645626989255374,
+     0.6840723441091344
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0010736700508504268,
+      "upper": 0.13689727000562282,
+      "cells": 32906,
+      "area_km2": 29.615399999999998,
+      "area_pct": 34.99819191253111,
+      "landslides": 14,
+      "landslide_pct": 11.76470588235294,
+      "scai": 2.9748463125651448,
+      "density_ratio": 0.3361518192641427
+     },
+     {
+      "cls": "Low",
+      "lower": 0.13689727000562282,
+      "upper": 0.2911540728114,
+      "cells": 22761,
+      "area_km2": 20.4849,
+      "area_pct": 24.208164046712472,
+      "landslides": 17,
+      "landslide_pct": 14.285714285714285,
+      "scai": 1.6945714832698733,
+      "density_ratio": 0.5901196909500587
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.2911540728114,
+      "upper": 0.47645626989255374,
+      "cells": 15219,
+      "area_km2": 13.697099999999999,
+      "area_pct": 16.18663717002404,
+      "landslides": 27,
+      "landslide_pct": 22.689075630252102,
+      "scai": 0.7134110456418001,
+      "density_ratio": 1.4017164524000019
+     },
+     {
+      "cls": "High",
+      "lower": 0.47645626989255374,
+      "upper": 0.6840723441091344,
+      "cells": 12608,
+      "area_km2": 11.347199999999999,
+      "area_pct": 13.409627533981409,
+      "landslides": 24,
+      "landslide_pct": 20.168067226890756,
+      "scai": 0.6648940318932449,
+      "density_ratio": 1.5039990615535554
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.6840723441091344,
+      "upper": 0.9712422411563675,
+      "cells": 10528,
+      "area_km2": 9.4752,
+      "area_pct": 11.197379336750974,
+      "landslides": 37,
+      "landslide_pct": 31.092436974789916,
+      "scai": 0.3601319300198286,
+      "density_ratio": 2.776760172153968
+     }
+    ]
+   },
+   "jenks_resub": {
+    "breaks": [
+     0.13689727000562282,
+     0.2911540728114,
+     0.47645626989255374,
+     0.6840723441091344
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0010736700508504268,
+      "upper": 0.13689727000562282,
+      "cells": 32906,
+      "area_km2": 29.615399999999998,
+      "area_pct": 34.99819191253111,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Low",
+      "lower": 0.13689727000562282,
+      "upper": 0.2911540728114,
+      "cells": 22761,
+      "area_km2": 20.4849,
+      "area_pct": 24.208164046712472,
+      "landslides": 2,
+      "landslide_pct": 1.680672268907563,
+      "scai": 14.40385760779392,
+      "density_ratio": 0.06942584599412455
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.2911540728114,
+      "upper": 0.47645626989255374,
+      "cells": 15219,
+      "area_km2": 13.697099999999999,
+      "area_pct": 16.18663717002404,
+      "landslides": 25,
+      "landslide_pct": 21.008403361344538,
+      "scai": 0.7704839292931442,
+      "density_ratio": 1.2978856040740758
+     },
+     {
+      "cls": "High",
+      "lower": 0.47645626989255374,
+      "upper": 0.6840723441091344,
+      "cells": 12608,
+      "area_km2": 11.347199999999999,
+      "area_pct": 13.409627533981409,
+      "landslides": 33,
+      "landslide_pct": 27.73109243697479,
+      "scai": 0.48355929592235986,
+      "density_ratio": 2.067998709636139
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.6840723441091344,
+      "upper": 0.9712422411563675,
+      "cells": 10528,
+      "area_km2": 9.4752,
+      "area_pct": 11.197379336750974,
+      "landslides": 59,
+      "landslide_pct": 49.57983193277311,
+      "scai": 0.22584544763955353,
+      "density_ratio": 4.427806761002273
+     }
+    ]
+   },
+   "quantile_cv": {
+    "breaks": [
+     0.07700562391253891,
+     0.16107632211730977,
+     0.29780767403434344,
+     0.5423572461212386
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0010736700508504268,
+      "upper": 0.07700562391253891,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 7,
+      "landslide_pct": 5.88235294117647,
+      "scai": 3.400108485248134,
+      "density_ratio": 0.2941082628212146
+     },
+     {
+      "cls": "Low",
+      "lower": 0.07700562391253891,
+      "upper": 0.16107632211730977,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 10,
+      "landslide_pct": 8.403361344537815,
+      "scai": 2.3799493735508714,
+      "density_ratio": 0.4201770050713329
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.16107632211730977,
+      "upper": 0.29780767403434344,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 16,
+      "landslide_pct": 13.445378151260504,
+      "scai": 1.4874683584692945,
+      "density_ratio": 0.6722832081141327
+     },
+     {
+      "cls": "High",
+      "lower": 0.29780767403434344,
+      "upper": 0.5423572461212386,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 32,
+      "landslide_pct": 26.89075630252101,
+      "scai": 0.7437341792346472,
+      "density_ratio": 1.3445664162282653
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.5423572461212386,
+      "upper": 0.9712422411563675,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 54,
+      "landslide_pct": 45.378151260504204,
+      "scai": 0.44075480364327657,
+      "density_ratio": 2.2688351703350844
+     }
+    ]
+   },
+   "quantile_resub": {
+    "breaks": [
+     0.07700562391253891,
+     0.16107632211730977,
+     0.29780767403434344,
+     0.5423572461212386
+    ],
+    "table": [
+     {
+      "cls": "Very low",
+      "lower": 0.0010736700508504268,
+      "upper": 0.07700562391253891,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Low",
+      "lower": 0.07700562391253891,
+      "upper": 0.16107632211730977,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 0,
+      "landslide_pct": 0.0,
+      "scai": "inf",
+      "density_ratio": 0.0
+     },
+     {
+      "cls": "Moderate",
+      "lower": 0.16107632211730977,
+      "upper": 0.29780767403434344,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 4,
+      "landslide_pct": 3.361344537815126,
+      "scai": 5.949873433877178,
+      "density_ratio": 0.16807080202853317
+     },
+     {
+      "cls": "High",
+      "lower": 0.29780767403434344,
+      "upper": 0.5423572461212386,
+      "cells": 18804,
+      "area_km2": 16.9236,
+      "area_pct": 19.99957456765438,
+      "landslides": 31,
+      "landslide_pct": 26.05042016806723,
+      "scai": 0.7677256043712487,
+      "density_ratio": 1.3025487157211322
+     },
+     {
+      "cls": "Very high",
+      "lower": 0.5423572461212386,
+      "upper": 0.9712422411563675,
+      "cells": 18805,
+      "area_km2": 16.9245,
+      "area_pct": 20.000638148518433,
+      "landslides": 84,
+      "landslide_pct": 70.58823529411765,
+      "scai": 0.2833423737706778,
+      "density_ratio": 3.5292991538545757
+     }
+    ]
+   }
+  }
+ },
+ "scai_primary": {
+  "model": "GPC",
+  "scheme": "fixed",
+  "breaks": [
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "assignment": "cv",
+  "justification": "Fixed probability thresholds were chosen a priori: the paper argues for calibrated probabilities, fixed thresholds have a direct probabilistic meaning, are identical for every model and future map, and do not force equal areas (quantile) or depend on the shape of the map histogram (Jenks)."
+ },
+ "tier_scheme_agreement": [
+  {
+   "model": "GPC",
+   "a": "fixed",
+   "b": "jenks",
+   "kappa": 0.4521538637318735,
+   "pct_cells_changing": 38.49630937440174
+  },
+  {
+   "model": "GPC",
+   "a": "fixed",
+   "b": "quantile",
+   "kappa": 0.038853116757900485,
+   "pct_cells_changing": 76.89157856671844
+  },
+  {
+   "model": "GPC",
+   "a": "jenks",
+   "b": "quantile",
+   "kappa": 0.13843193594429248,
+   "pct_cells_changing": 68.92535789496075
+  }
+ ],
+ "tier_agreement_GPC_vs_BLR_fixed": {
+  "kappa": 0.43918015794225573,
+  "weighted_kappa_linear": 0.6246054419942759,
+  "pct_cells_changing": 37.62098232328604
+ },
+ "bivariate": {
+  "model": "GPC",
+  "uncertainty_axis": "epistemic SD of p (probability scale, unnormalised)",
+  "primary_scheme": "C2_fixedP_uncJenks",
+  "schemes": {
+   "A_quantile_terciles": {
+    "p_breaks": [
+     0.11242101439263621,
+     0.31106594539505295
+    ],
+    "unc_breaks": [
+     0.19521426627432695,
+     0.2783078400208177
+    ],
+    "uncertainty_variable": "epistemic SD",
+    "cells": {
+     "SL_UL": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "Low",
+      "uncertainty": "Low",
+      "area_pct": 29.687732658314008,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UM": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "Low",
+      "uncertainty": "Moderate",
+      "area_pct": 3.6459552019740062,
+      "landslides_cv": 0,
+      "landslide_pct_cv": 0.0,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UH": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "Low",
+      "uncertainty": "High",
+      "area_pct": 0.0,
+      "landslides_cv": 0,
+      "landslide_pct_cv": 0.0,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UL": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "Moderate",
+      "uncertainty": "Low",
+      "area_pct": 1.970815341090383,
+      "landslides_cv": 0,
+      "landslide_pct_cv": 0.0,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UM": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "Moderate",
+      "uncertainty": "Moderate",
+      "area_pct": 21.851268851970815,
+      "landslides_cv": 8,
+      "landslide_pct_cv": 6.722689075630252,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UH": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "Moderate",
+      "uncertainty": "High",
+      "area_pct": 9.510540086362766,
+      "landslides_cv": 12,
+      "landslide_pct_cv": 10.084033613445378,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SH_UL": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "High",
+      "uncertainty": "Low",
+      "area_pct": 1.6751398608836228,
+      "landslides_cv": 5,
+      "landslide_pct_cv": 4.201680672268908,
+      "landslides_resub": 52,
+      "landslide_pct_resub": 43.69747899159664
+     },
+     "SH_UM": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "High",
+      "uncertainty": "Moderate",
+      "area_pct": 7.835400225479143,
+      "landslides_cv": 16,
+      "landslide_pct_cv": 13.445378151260504,
+      "landslides_resub": 65,
+      "landslide_pct_resub": 54.621848739495796
+     },
+     "SH_UH": {
+      "scheme": "A_quantile_terciles",
+      "susceptibility": "High",
+      "uncertainty": "High",
+      "area_pct": 23.823147773925253,
+      "landslides_cv": 77,
+      "landslide_pct_cv": 64.70588235294117,
+      "landslides_resub": 2,
+      "landslide_pct_resub": 1.680672268907563
+     }
+    }
+   },
+   "B_jenks": {
+    "p_breaks": [
+     0.24069080190329956,
+     0.5315236738905806
+    ],
+    "unc_breaks": [
+     0.18134216862843452,
+     0.26868601697378913
+    ],
+    "uncertainty_variable": "epistemic SD",
+    "cells": {
+     "SL_UL": {
+      "scheme": "B_jenks",
+      "susceptibility": "Low",
+      "uncertainty": "Low",
+      "area_pct": 27.418051094424712,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UM": {
+      "scheme": "B_jenks",
+      "susceptibility": "Low",
+      "uncertainty": "Moderate",
+      "area_pct": 25.339814086064965,
+      "landslides_cv": 6,
+      "landslide_pct_cv": 5.042016806722689,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UH": {
+      "scheme": "B_jenks",
+      "susceptibility": "Low",
+      "uncertainty": "High",
+      "area_pct": 6.634617429963201,
+      "landslides_cv": 7,
+      "landslide_pct_cv": 5.88235294117647,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UL": {
+      "scheme": "B_jenks",
+      "susceptibility": "Moderate",
+      "uncertainty": "Low",
+      "area_pct": 0.0,
+      "landslides_cv": 0,
+      "landslide_pct_cv": 0.0,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UM": {
+      "scheme": "B_jenks",
+      "susceptibility": "Moderate",
+      "uncertainty": "Moderate",
+      "area_pct": 2.5887558231052306,
+      "landslides_cv": 0,
+      "landslide_pct_cv": 0.0,
+      "landslides_resub": 1,
+      "landslide_pct_resub": 0.8403361344537815
+     },
+     "SM_UH": {
+      "scheme": "B_jenks",
+      "susceptibility": "Moderate",
+      "uncertainty": "High",
+      "area_pct": 20.75258981940397,
+      "landslides_cv": 46,
+      "landslide_pct_cv": 38.655462184873954,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SH_UL": {
+      "scheme": "B_jenks",
+      "susceptibility": "High",
+      "uncertainty": "Low",
+      "area_pct": 1.2518346769904916,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 38,
+      "landslide_pct_resub": 31.932773109243694
+     },
+     "SH_UM": {
+      "scheme": "B_jenks",
+      "susceptibility": "High",
+      "uncertainty": "Moderate",
+      "area_pct": 5.414690178894301,
+      "landslides_cv": 18,
+      "landslide_pct_cv": 15.126050420168067,
+      "landslides_resub": 73,
+      "landslide_pct_resub": 61.34453781512605
+     },
+     "SH_UH": {
+      "scheme": "B_jenks",
+      "susceptibility": "High",
+      "uncertainty": "High",
+      "area_pct": 10.599646891153135,
+      "landslides_cv": 40,
+      "landslide_pct_cv": 33.61344537815126,
+      "landslides_resub": 7,
+      "landslide_pct_resub": 5.88235294117647
+     }
+    }
+   },
+   "C1_fixedP_uncTerciles": {
+    "p_breaks": [
+     0.3333333333333333,
+     0.6666666666666666
+    ],
+    "unc_breaks": [
+     0.19521426627432695,
+     0.2783078400208177
+    ],
+    "uncertainty_variable": "epistemic SD",
+    "cells": {
+     "SL_UL": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "Low",
+      "uncertainty": "Low",
+      "area_pct": 31.658547999404398,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UM": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "Low",
+      "uncertainty": "Moderate",
+      "area_pct": 25.87585884154772,
+      "landslides_cv": 8,
+      "landslide_pct_cv": 6.722689075630252,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UH": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "Low",
+      "uncertainty": "High",
+      "area_pct": 11.036778626278956,
+      "landslides_cv": 16,
+      "landslide_pct_cv": 13.445378151260504,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UL": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "Moderate",
+      "uncertainty": "Low",
+      "area_pct": 0.0,
+      "landslides_cv": 0,
+      "landslide_pct_cv": 0.0,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UM": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "Moderate",
+      "uncertainty": "Moderate",
+      "area_pct": 2.3962476867116207,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 12,
+      "landslide_pct_resub": 10.084033613445378
+     },
+     "SM_UH": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "Moderate",
+      "uncertainty": "High",
+      "area_pct": 19.63582991214822,
+      "landslides_cv": 57,
+      "landslide_pct_cv": 47.89915966386555,
+      "landslides_resub": 2,
+      "landslide_pct_resub": 1.680672268907563
+     },
+     "SH_UL": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "High",
+      "uncertainty": "Low",
+      "area_pct": 1.6751398608836228,
+      "landslides_cv": 5,
+      "landslide_pct_cv": 4.201680672268908,
+      "landslides_resub": 52,
+      "landslide_pct_resub": 43.69747899159664
+     },
+     "SH_UM": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "High",
+      "uncertainty": "Moderate",
+      "area_pct": 5.060517751164621,
+      "landslides_cv": 15,
+      "landslide_pct_cv": 12.605042016806722,
+      "landslides_resub": 53,
+      "landslide_pct_resub": 44.537815126050425
+     },
+     "SH_UH": {
+      "scheme": "C1_fixedP_uncTerciles",
+      "susceptibility": "High",
+      "uncertainty": "High",
+      "area_pct": 2.661079321860841,
+      "landslides_cv": 16,
+      "landslide_pct_cv": 13.445378151260504,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     }
+    }
+   },
+   "C2_fixedP_uncJenks": {
+    "p_breaks": [
+     0.3333333333333333,
+     0.6666666666666666
+    ],
+    "unc_breaks": [
+     0.18134216862843452,
+     0.26868601697378913
+    ],
+    "uncertainty_variable": "epistemic SD",
+    "cells": {
+     "SL_UL": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "Low",
+      "uncertainty": "Low",
+      "area_pct": 27.418051094424712,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UM": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "Low",
+      "uncertainty": "Moderate",
+      "area_pct": 27.275531258641593,
+      "landslides_cv": 6,
+      "landslide_pct_cv": 5.042016806722689,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UH": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "Low",
+      "uncertainty": "High",
+      "area_pct": 13.877603114164769,
+      "landslides_cv": 18,
+      "landslide_pct_cv": 15.126050420168067,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UL": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "Moderate",
+      "uncertainty": "Low",
+      "area_pct": 0.0,
+      "landslides_cv": 0,
+      "landslide_pct_cv": 0.0,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UM": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "Moderate",
+      "uncertainty": "Moderate",
+      "area_pct": 1.2965050732807215,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 9,
+      "landslide_pct_resub": 7.563025210084033
+     },
+     "SM_UH": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "Moderate",
+      "uncertainty": "High",
+      "area_pct": 20.73557252557912,
+      "landslides_cv": 57,
+      "landslide_pct_cv": 47.89915966386555,
+      "landslides_resub": 5,
+      "landslide_pct_resub": 4.201680672268908
+     },
+     "SH_UL": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "High",
+      "uncertainty": "Low",
+      "area_pct": 1.2518346769904916,
+      "landslides_cv": 1,
+      "landslide_pct_cv": 0.8403361344537815,
+      "landslides_resub": 38,
+      "landslide_pct_resub": 31.932773109243694
+     },
+     "SH_UM": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "High",
+      "uncertainty": "Moderate",
+      "area_pct": 4.77122375614218,
+      "landslides_cv": 17,
+      "landslide_pct_cv": 14.285714285714285,
+      "landslides_resub": 65,
+      "landslide_pct_resub": 54.621848739495796
+     },
+     "SH_UH": {
+      "scheme": "C2_fixedP_uncJenks",
+      "susceptibility": "High",
+      "uncertainty": "High",
+      "area_pct": 3.373678500776414,
+      "landslides_cv": 18,
+      "landslide_pct_cv": 15.126050420168067,
+      "landslides_resub": 2,
+      "landslide_pct_resub": 1.680672268907563
+     }
+    }
+   },
+   "D_fixedP_latentSDterciles_SUPPL": {
+    "p_breaks": [
+     0.3333333333333333,
+     0.6666666666666666
+    ],
+    "unc_breaks": [
+     2.217167303873247,
+     2.7182511935842752
+    ],
+    "uncertainty_variable": "latent SD",
+    "cells": {
+     "SL_UL": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "Low",
+      "uncertainty": "Low",
+      "area_pct": 14.528514602965265,
+      "landslides_cv": 2,
+      "landslide_pct_cv": 1.680672268907563,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UM": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "Low",
+      "uncertainty": "Moderate",
+      "area_pct": 24.681457531216097,
+      "landslides_cv": 3,
+      "landslide_pct_cv": 2.5210084033613445,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SL_UH": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "Low",
+      "uncertainty": "High",
+      "area_pct": 29.36121333304971,
+      "landslides_cv": 20,
+      "landslide_pct_cv": 16.80672268907563,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UL": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "Moderate",
+      "uncertainty": "Low",
+      "area_pct": 12.405607198315288,
+      "landslides_cv": 13,
+      "landslide_pct_cv": 10.92436974789916,
+      "landslides_resub": 14,
+      "landslide_pct_resub": 11.76470588235294
+     },
+     "SM_UM": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "Moderate",
+      "uncertainty": "Moderate",
+      "area_pct": 6.349577758396971,
+      "landslides_cv": 13,
+      "landslide_pct_cv": 10.92436974789916,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SM_UH": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "Moderate",
+      "uncertainty": "High",
+      "area_pct": 3.2768926421475824,
+      "landslides_cv": 32,
+      "landslide_pct_cv": 26.89075630252101,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     },
+     "SH_UL": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "High",
+      "uncertainty": "Low",
+      "area_pct": 6.399566059007467,
+      "landslides_cv": 13,
+      "landslide_pct_cv": 10.92436974789916,
+      "landslides_resub": 97,
+      "landslide_pct_resub": 81.5126050420168
+     },
+     "SH_UM": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "High",
+      "uncertainty": "Moderate",
+      "area_pct": 2.301588989810895,
+      "landslides_cv": 9,
+      "landslide_pct_cv": 7.563025210084033,
+      "landslides_resub": 8,
+      "landslide_pct_resub": 6.722689075630252
+     },
+     "SH_UH": {
+      "scheme": "D_fixedP_latentSDterciles_SUPPL",
+      "susceptibility": "High",
+      "uncertainty": "High",
+      "area_pct": 0.6955818850907234,
+      "landslides_cv": 14,
+      "landslide_pct_cv": 11.76470588235294,
+      "landslides_resub": 0,
+      "landslide_pct_resub": 0.0
+     }
+    }
+   }
+  },
+  "agreement": [
+   {
+    "a": "A_quantile_terciles",
+    "b": "B_jenks",
+    "kappa": 0.444096962347438,
+    "pct_cells_changing": 47.48888557997065,
+    "kappa_susc_axis": 0.3681043297482889,
+    "kappa_unc_axis": 0.8602454746847508
+   },
+   {
+    "a": "A_quantile_terciles",
+    "b": "C1_fixedP_uncTerciles",
+    "kappa": 0.33568345811175737,
+    "pct_cells_changing": 57.269575205802894,
+    "kappa_susc_axis": 0.14095482308035912,
+    "kappa_unc_axis": 1.0
+   },
+   {
+    "a": "A_quantile_terciles",
+    "b": "C2_fixedP_uncJenks",
+    "kappa": 0.2981317916545304,
+    "pct_cells_changing": 61.35159856203867,
+    "kappa_susc_axis": 0.14095482308035912,
+    "kappa_unc_axis": 0.8602454746847508
+   },
+   {
+    "a": "A_quantile_terciles",
+    "b": "D_fixedP_latentSDterciles_SUPPL",
+    "kappa": -0.002923960045067897,
+    "pct_cells_changing": 92.66022845716961,
+    "kappa_susc_axis": 0.14095482308035912,
+    "kappa_unc_axis": -0.09890770257692649
+   },
+   {
+    "a": "B_jenks",
+    "b": "C1_fixedP_uncTerciles",
+    "kappa": 0.6858067702742671,
+    "pct_cells_changing": 24.920763225628047,
+    "kappa_susc_axis": 0.6753281778281837,
+    "kappa_unc_axis": 0.8602454746847508
+   },
+   {
+    "a": "B_jenks",
+    "b": "C2_fixedP_uncJenks",
+    "kappa": 0.7860474497358444,
+    "pct_cells_changing": 17.048137669907042,
+    "kappa_susc_axis": 0.6753281778281837,
+    "kappa_unc_axis": 1.0
+   },
+   {
+    "a": "B_jenks",
+    "b": "D_fixedP_latentSDterciles_SUPPL",
+    "kappa": 0.12352042447966038,
+    "pct_cells_changing": 75.98328050881709,
+    "kappa_susc_axis": 0.6753281778281837,
+    "kappa_unc_axis": -0.09166471503956197
+   },
+   {
+    "a": "C1_fixedP_uncTerciles",
+    "b": "C2_fixedP_uncJenks",
+    "kappa": 0.8809721925838916,
+    "pct_cells_changing": 9.316968369105103,
+    "kappa_susc_axis": 1.0,
+    "kappa_unc_axis": 0.8602454746847508
+   },
+   {
+    "a": "C1_fixedP_uncTerciles",
+    "b": "D_fixedP_latentSDterciles_SUPPL",
+    "kappa": 0.1354225803401652,
+    "pct_cells_changing": 73.26051349684116,
+    "kappa_susc_axis": 1.0,
+    "kappa_unc_axis": -0.09890770257692649
+   },
+   {
+    "a": "C2_fixedP_uncJenks",
+    "b": "D_fixedP_latentSDterciles_SUPPL",
+    "kappa": 0.13601381410481372,
+    "pct_cells_changing": 72.77764778456105,
+    "kappa_susc_axis": 1.0,
+    "kappa_unc_axis": -0.09166471503956197
+   }
+  ],
+  "note": "Landslide shares: cv = each landslide classified with its spatial-OOF predictive mean and epistemic SD (fold model never saw it; fold models are trained on fewer points so OOF epistemic SD is systematically larger); resub = deployed full-data model. Class breaks always from the full-data map.",
+  "oof_vs_full_epi_sd_median": {
+   "oof": 0.3216721027156579,
+   "full_at_landslides": 0.2029751083433606,
+   "grid": 0.24143574149673014
+  },
+  "grid_spearman": {
+   "p_vs_epiSD": 0.792444168351176,
+   "p_vs_latentSD": -0.4531707364608165,
+   "epiSD_vs_latentSD": -0.04315725749179541
+  },
+  "supplementary_scheme_note": "D_fixedP_latentSDterciles_SUPPL was added after inspecting the primary scheme (not pre-specified): it uses latent SD, which is nearly independent of pi_bar."
+ }
+}

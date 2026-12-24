@@ -1,0 +1,136 @@
+{
+ "primary_dataset": "modelling_table_qc119.csv (119 documented landslides + 151 random non-landslides, replicate 1)",
+ "n_landslides": 119,
+ "n_nonlandslides": 151,
+ "prevalence": 0.44074074074074077,
+ "skewness_grid": {
+  "dist_river_m": 0.6661754786233952,
+  "dist_road_m": 3.9366830538216386
+ },
+ "log1p_rule": "distance variable log1p-transformed if grid skewness > 2 (label-free, a priori)",
+ "log1p_applied": [
+  "dist_road_m"
+ ],
+ "twi_skew_grid": 2.293458935523597,
+ "vif_before": {
+  "elevation_m": 3.294781195006958,
+  "slope_deg": 19.2823544825992,
+  "curvature": 1.574799714025803,
+  "spi_ln": 1.5683697287825111,
+  "twi_ln": 2.5128246556676093,
+  "tri": 21.339794308180974,
+  "ndvi": 1.6053817136741928,
+  "precip_mm": 1.101246883790779,
+  "drainage_density_km_km2": 3.1365342035624453,
+  "dist_river_m": 3.3956444082620876,
+  "dist_road_log1p": 1.389560277391211,
+  "aspect_sin": 1.062264431289321,
+  "aspect_cos": 1.0725374817379139
+ },
+ "vif_after": {
+  "elevation_m": 2.6079725015170285,
+  "slope_deg": 2.508702691695651,
+  "curvature": 1.5727485141661763,
+  "spi_ln": 1.5683647856702678,
+  "twi_ln": 2.403081156551295,
+  "ndvi": 1.5882978504100604,
+  "precip_mm": 1.1008407367855573,
+  "drainage_density_km_km2": 3.1316734600865073,
+  "dist_river_m": 3.3742554355638292,
+  "dist_road_log1p": 1.3707708348144156,
+  "aspect_sin": 1.0466865616464203,
+  "aspect_cos": 1.0582747501191088
+ },
+ "vif_removed": [
+  {
+   "predictor": "tri",
+   "vif": 21.339794308180974
+  }
+ ],
+ "features_final": [
+  "elevation_m",
+  "slope_deg",
+  "curvature",
+  "spi_ln",
+  "twi_ln",
+  "ndvi",
+  "precip_mm",
+  "drainage_density_km_km2",
+  "dist_river_m",
+  "dist_road_log1p",
+  "aspect_sin",
+  "aspect_cos",
+  "lulc_grp",
+  "soil_code"
+ ],
+ "n_model_columns": 18,
+ "model_columns": [
+  "elevation_m",
+  "slope_deg",
+  "curvature",
+  "spi_ln",
+  "twi_ln",
+  "ndvi",
+  "precip_mm",
+  "drainage_density_km_km2",
+  "dist_river_m",
+  "dist_road_log1p",
+  "aspect_sin",
+  "aspect_cos",
+  "lulc_grp=2",
+  "lulc_grp=7",
+  "lulc_grp=99",
+  "soil_code=4",
+  "soil_code=6",
+  "soil_code=7"
+ ],
+ "lulc_rule": "LULC class keeps its own level if >= 10% of training rows; all others -> Other",
+ "lulc_levels": {
+  "Water": "Other",
+  "Trees": "Trees",
+  "Flooded vegetation": "Other",
+  "Crops": "Other",
+  "Built area": "Built area",
+  "Barren": "Other",
+  "Rangeland": "Other"
+ },
+ "lulc_training_counts": {
+  "Trees": 122,
+  "Crops": 18,
+  "Built area": 129,
+  "Rangeland": 1
+ },
+ "spearman_slope_tri": 0.9611188082141044,
+ "spearman_top_pairs": [
+  {
+   "a": "slope_deg",
+   "b": "tri",
+   "rho": 0.9611188082141044
+  },
+  {
+   "a": "drainage_density_km_km2",
+   "b": "dist_river_m",
+   "rho": -0.8294180667245051
+  },
+  {
+   "a": "curvature",
+   "b": "twi_ln",
+   "rho": -0.7678645187938868
+  },
+  {
+   "a": "elevation_m",
+   "b": "tri",
+   "rho": 0.7622610278147391
+  },
+  {
+   "a": "elevation_m",
+   "b": "slope_deg",
+   "rho": 0.6995105861839288
+  },
+  {
+   "a": "elevation_m",
+   "b": "twi_ln",
+   "rho": -0.6080622962363452
+  }
+ ]
+}
